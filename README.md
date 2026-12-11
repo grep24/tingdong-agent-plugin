@@ -63,7 +63,7 @@ Tingdong's server stores only opaque ciphertext envelopes (30-day TTL) and never
 ## Links
 
 - Setup instructions for agents: https://tingdong.app/install.md
-- Official Claude Directory: https://claude.ai/plugins/id/plugin_017nxJD9R9b352E8jdoiCPRP
+- Official Claude Directory: https://claude.ai/directory/tingdong
 - Human guide: https://tingdong.app/mcp
 - Privacy policy: https://ios.tingdong.app/privacy
 - Support: hi@tingdong.app

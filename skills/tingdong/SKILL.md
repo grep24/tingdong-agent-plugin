@@ -11,7 +11,7 @@ Use this skill whenever the user asks about something they recorded, heard, disc
 
 1. **Hosted MCP hosts** (Claude, ChatGPT, Grok / Grok Bot, Meta Muse):
    - Remote MCP endpoint: `https://mcp.tingdong.app/mcp` (OAuth 2.1).
-   - Claude one-click directory: `https://claude.ai/plugins/id/plugin_017nxJD9R9b352E8jdoiCPRP`.
+   - Claude one-click directory: `https://claude.ai/directory/tingdong`.
 2. **Local Mac / Windows desktop agents** (Claude Code, Codex, Cursor, Claude Desktop, OpenClaw, Hermes, Gemini CLI):
    - Prefer the bundled desktop stdio helper (`/Applications/Tingdong.app/Contents/MacOS/tingdong-mcp` on Mac) after the user turns on **Settings › Memories › Connect Your Agent (MCP)**.
    - Or connect remotely via Device Flow: `npx -y tingdong-agent connect --name "<Agent Name>"` and have the user approve the 6-character code at `https://mcp.tingdong.app/device`.
