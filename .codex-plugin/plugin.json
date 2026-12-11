@@ -1,0 +1,16 @@
+{
+  "name": "tingdong",
+  "version": "0.1.0",
+  "description": "Read-only access to your Tingdong (听懂) spoken memories, smart summaries, transcripts, and to-dos via MCP and CLI.",
+  "author": {
+    "name": "Tingdong",
+    "url": "https://tingdong.app"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "tingdong": {
+      "type": "http",
+      "url": "https://mcp.tingdong.app/mcp"
+    }
+  }
+}

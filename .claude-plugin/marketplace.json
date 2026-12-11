@@ -1,0 +1,14 @@
+{
+  "name": "tingdong-plugins",
+  "owner": {
+    "name": "Tingdong",
+    "email": "hi@tingdong.app"
+  },
+  "plugins": [
+    {
+      "name": "tingdong",
+      "source": ".",
+      "description": "Connect Claude to your Tingdong (听懂) spoken memories, smart summaries, transcripts, and to-dos (read-only)."
+    }
+  ]
+}

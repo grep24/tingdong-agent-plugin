@@ -1,0 +1,19 @@
+{
+  "name": "tingdong",
+  "version": "0.1.0",
+  "description": "Read-only access to your Tingdong (听懂) spoken memories, smart summaries, transcripts, and to-dos via MCP.",
+  "author": {
+    "name": "Tingdong",
+    "url": "https://tingdong.app"
+  },
+  "homepage": "https://tingdong.app/mcp",
+  "repository": "https://github.com/grep24/tingdong-agent-plugin",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "tingdong": {
+      "type": "http",
+      "url": "https://mcp.tingdong.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tingdong",
+  "version": "0.1.0",
+  "description": "Connect Gemini CLI to your Tingdong (听懂) spoken memories, smart summaries, transcripts, and to-dos (read-only).",
+  "contextFileName": "SKILL.md",
+  "mcpServers": {
+    "tingdong": {
+      "command": "node",
+      "args": ["${extensionPath}/bin/tingdong-agent.mjs", "serve"]
+    }
+  }
+}
