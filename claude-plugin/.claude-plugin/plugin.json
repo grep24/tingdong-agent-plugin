@@ -1,0 +1,34 @@
+{
+  "name": "tingdong",
+  "version": "1.0.0",
+  "description": "Search and read your Tingdong spoken memories, smart summaries, transcripts, and to-dos from iPhone and iPad (read-only).",
+  "author": {
+    "name": "GREP ADVISORY PTE. LTD.",
+    "url": "https://tingdong.app"
+  },
+  "homepage": "https://tingdong.app/mcp",
+  "repository": "https://github.com/grep24/tingdong-agent-plugin",
+  "privacyPolicyUrl": "https://ios.tingdong.app/privacy",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "categories": [
+    "Productivity",
+    "Communication",
+    "Education"
+  ],
+  "tags": [
+    "meetings",
+    "transcripts",
+    "summaries",
+    "notes",
+    "todos",
+    "voice"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "tingdong": {
+      "type": "http",
+      "url": "https://mcp.tingdong.app/mcp"
+    }
+  }
+}
