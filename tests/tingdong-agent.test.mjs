@@ -287,6 +287,8 @@ test('RFC 8628 Device Flow, rotating token refresh, stdio MCP proxy, E2EE inbox,
     const pairRes = await registerInboxKey({ store });
     assert.equal(pairRes.registered, true);
     assert.equal(mock.state.registeredKey.public_key, pairRes.public_key);
+    assert.equal(mock.state.registeredKey.alg, 'x25519-aes256gcm-v1');
+    assert.equal(mock.state.registeredKey.algorithm, 'x25519-aes256gcm-v1');
 
     const sealed = sealEnvelope(mock.state.registeredKey.public_key, {
       id: 'mem_99',
