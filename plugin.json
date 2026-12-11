@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tingdong",
-  "version": "0.1.0",
-  "description": "Connect personal and coding agents to your Tingdong (听懂) spoken memories, smart summaries, transcripts, and to-dos (read-only).",
+  "version": "1.0.0",
+  "description": "Connect personal and coding agents to your Tingdong spoken memories, smart summaries, transcripts, and to-dos (read-only).",
   "homepage": "https://tingdong.app/mcp",
   "license": "MIT",
   "skills": [
