@@ -9,7 +9,7 @@ Use the Tingdong connector whenever the user asks about something they recorded,
 
 ## Available Tools (Strictly Read-Only)
 
-- `list_memories`: Browse recent memories or filter by date range (`since`, `until`, `limit`). Returns titles, timestamps, durations, languages, and smart gists.
+- `list_memories`: Browse recent memories or filter by date range (`after`, `before`, `limit`). Returns titles, timestamps, durations, languages, and smart gists.
 - `search_memories`: Keyword and substring search across smart summaries, notes, and (when enabled by the user) transcripts in both original and translated text.
 - `get_memory`: Fetch one memory's smart summary, timestamped key points, decisions, open questions, speakers, and action items.
 - `get_transcript`: Read a memory's verbatim timestamped transcript page by page (available only when the user enables **Transcripts too** in Tingdong).

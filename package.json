@@ -1,11 +1,12 @@
 {
   "name": "tingdong-agent",
   "version": "0.1.0",
+  "mcpName": "app.tingdong/mcp",
   "description": "Zero-dependency CLI, stdio MCP bridge, and E2EE Agent Inbox client for Tingdong (听懂).",
   "type": "module",
   "license": "MIT",
   "engines": {
-    "node": ">=18.18.0"
+    "node": ">=20"
   },
   "bin": {
     "tingdong-agent": "./bin/tingdong-agent.mjs"
@@ -43,6 +44,9 @@
     "oauth-device-flow"
   ],
   "homepage": "https://tingdong.app/mcp",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/grep24/tingdong-agent-plugin.git"

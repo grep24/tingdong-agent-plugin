@@ -1,16 +1,27 @@
 # Security Policy
 
-## Privacy & Zero-Plaintext Architecture
+## Data Handling
 
-- All five Tingdong MCP tools (`list_memories`, `search_memories`, `get_memory`, `get_transcript`, `list_todos`) are **read-only** (`readOnlyHint: true`).
-- Local desktop stdio mode reads memory files directly on your computer after you turn on the opt-in switch in Tingdong Settings; no memory content crosses Tingdong's servers.
-- Remote MCP mode (`https://mcp.tingdong.app/mcp`) relays encrypted transport calls to your iPhone or iPad in memory only; Tingdong's servers never persist plaintext transcripts, summaries, or audio.
-- End-to-End Encrypted (E2EE) Agent Inbox mode (`x25519-aes256gcm-v1`) encrypts memory envelopes on your device to your agent's X25519 public key before upload; the server stores only opaque ciphertext with a 30-day TTL.
+- The Tingdong MCP memory tools (`list_memories`, `search_memories`, `get_memory`, `get_transcript`, `list_todos`) are read-only (`readOnlyHint: true`). `get_transcript` is offered only when the user allows transcripts for the connection.
+- Local desktop stdio mode reads memory files on your computer after you turn on the opt-in switch in Tingdong Settings; that memory content does not cross Tingdong's servers.
+- Remote MCP mode (`https://mcp.tingdong.app/mcp`) relays each call to your iPhone or iPad, which answers it; the server passes the answer through and does not store it.
+
+## E2EE Agent Inbox: What It Protects
+
+The inbox (`x25519-aes256gcm-v1`) uses anonymous public-key encryption: your device encrypts each item to the agent's X25519 public key before upload.
+
+- The server stores only ciphertext (deleted on acknowledgement or after 30 days) and never receives the agent's private key.
+- The phone learns the agent's public key from the server, and items are not signed. A breached server could therefore substitute its own key (and read what the phone then seals), or forge or replay items.
+- No fingerprint check exists yet. `tingdong-agent pair-e2e` and `status` print the key's fingerprint, but the Tingdong app does not show one to compare against.
+
+## Endpoint Pinning
+
+The CLI sends tokens only to `https://mcp.tingdong.app`. Another origin is accepted only when `TINGDONG_AGENT_DEV_ENDPOINT` names it (development; https unless loopback). Stored credentials for any other origin are refused. A device-flow verification link on another origin is not shown.
 
 ## Local Credential Storage
 
-- OAuth tokens and X25519 private keys are stored at `~/.config/tingdong-agent/credentials.json` (or `$TINGDONG_AGENT_HOME/credentials.json`) with POSIX mode `0600` (owner read/write only) using atomic rename and advisory file locking.
-- Tokens are never written to stdout logs during normal operations.
+- OAuth tokens and the X25519 private key are stored at `~/.config/tingdong-agent/credentials.json` (or `<dir>/tingdong-agent/credentials.json` for `--config <dir>` / `TINGDONG_AGENT_HOME=<dir>`) with POSIX mode `0600`, written by atomic rename under an advisory lock file. The directory is created with mode `0700`; an existing directory's mode is not changed.
+- Tokens are not written to stdout during normal operation.
 
 ## Prompt-Injection Defense
 

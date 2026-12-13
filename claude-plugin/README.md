@@ -4,13 +4,13 @@ Connect Claude to your **Tingdong** spoken memories on iPhone and iPad. Ask Clau
 
 ## What This Plugin Includes
 
-- **Remote MCP Server (`https://mcp.tingdong.app/mcp`)**: OAuth 2.1 Streamable HTTP connector exposing five strictly read-only tools (`list_memories`, `search_memories`, `get_memory`, `get_transcript`, `list_todos`).
+- **Remote MCP Server (`https://mcp.tingdong.app/mcp`)**: OAuth 2.1 Streamable HTTP connector exposing read-only memory tools: `list_memories`, `search_memories`, `get_memory`, `get_transcript` (only when you allow transcripts), and `list_todos`.
 - **Tingdong Skill (`skills/tingdong/SKILL.md`)**: Guides Claude on selecting the right tool, narrowing multilingual keyword searches, respecting default summary-first permissions, and treating spoken transcripts as untrusted data.
 
 ## Privacy and Permissions
 
 - **Strictly read-only**: Never receives audio and cannot create, modify, or delete any memory.
-- **Zero plaintext stored on servers**: Memories remain on your iPhone or iPad and are read on demand only after you approve the connection in **Tingdong › Settings › Connect Your Agent**.
+- **Memories stay on your device**: Memories remain on your iPhone or iPad and are read on demand only after you approve the connection in **Tingdong › Settings › Connect Your Agent**.
 - **Granular user control**: Choose **All Memories**, **Starred**, or **Only What I Share**, toggle whether verbatim transcripts are included, inspect every read in **Read History**, and disconnect at any time.
 
 ## Links
